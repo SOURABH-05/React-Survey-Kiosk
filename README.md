@@ -78,5 +78,4 @@ This project was built with the philosophy that forms should not feel like chore
 
 ---
 
-*Handcrafted by a dedicated frontend developer.* ☕
->>>>>>> de545d7 (Initial commit)
+
